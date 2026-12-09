@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Writing Guide.md",
+                "file": "Global Warming Story/Novel Title & Thematic Direction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Writing Guide"
+              "title": "Novel Title & Thematic Direction"
             }
           },
           {
@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       },
       {
         "id": "fcad276b2a9672a7",
@@ -62,12 +62,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Global Warming Story/Idea.md",
+                "file": "Global Warming Story/Outline.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Idea"
+              "title": "Outline"
             }
           },
           {
@@ -76,12 +76,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Global Warming Story/Power System & Rankings.md",
+                "file": "Global Warming Story/Idea.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Power System & Rankings"
+              "title": "Idea"
             }
           }
         ]
@@ -251,13 +251,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "5c66ac9af8ef0368",
+  "active": "7768ce0dc526ae82",
   "lastOpenFiles": [
-    "Welcome.md",
+    "Global Warming Story/Core.md",
+    "Global Warming Story/Outline.md",
     "Global Warming Story/Idea.md",
     "Global Warming Story/Power System & Rankings.md",
-    "Global Warming Story/Core.md",
+    "Global Warming Story/Novel Title & Thematic Direction.md",
+    "Global Warming Story/Synopsis.md",
+    "Global Warming Story/Chapters",
     "Writing Guide.md",
+    "Global Warming Story/Power System.md",
+    "Welcome.md",
     "Global Warming Story"
   ]
 }
